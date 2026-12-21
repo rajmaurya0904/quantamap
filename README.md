@@ -24,7 +24,10 @@ pip install -e ".[dev]"
 
 ## Limitations
 
-<!-- Honest and short: what it does NOT do, known gaps. -->
+- Does not support custom notebook templates beyond the built‑in ones.
+- No built‑in CI/CD integration; you must add your own workflow.
+- Limited to Python projects; other languages are not handled.
+- Does not manage large data files automatically; you need to configure DVC yourself.
 
 ## Development
 
